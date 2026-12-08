@@ -1,0 +1,8 @@
+# Materiais fornecidos pelo curso; manter somente como referências locais.
+/content-base.txt
+/requirement.txt
+/Micro-capstone exemplo.pdf
+
+# Configuração local do agente e do Speckit.
+/.github/
+/.specify/

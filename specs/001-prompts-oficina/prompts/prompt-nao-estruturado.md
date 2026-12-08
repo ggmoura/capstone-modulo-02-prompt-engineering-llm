@@ -1,0 +1,5 @@
+# Prompt não estruturado — Oficina mecânica
+
+## Texto do prompt
+
+Analise o caso fictício de oficina mecânica abaixo e prepare um relatório claro para apoiar a conversa com o cliente. Organize o que foi informado e observado, diferencie isso de hipóteses, destaque dados ausentes ou conflitantes e indique o que precisa ser conferido por um profissional. Apresente itens e valores cotados de forma conferível, sem completar preços ou somar dados desconhecidos como zero. Registre cada serviço no estado informado e mantenha separadas as garantias de peças e de serviços, sem presumir prazo ou condição. Só sugira serviço adicional quando uma constatação fornecida sustentar a recomendação e o benefício ao cliente estiver claro; se não houver suporte, diga que não há recomendação adicional justificada. Use apenas os dados fornecidos, não invente diagnóstico confirmado, preços, estados, urgência ou condições, e identifique o relatório como apoio sujeito à validação profissional. Dados do caso: [cole aqui o caso fictício, sem informações pessoais reais].
