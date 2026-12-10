@@ -6,3 +6,11 @@
 # Configuração local do agente e do Speckit.
 /.github/
 /.specify/
+
+# Local operating-system, editor, and temporary files.
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
